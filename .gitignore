@@ -1,0 +1,33 @@
+# build products
+NXP Toolkit.app/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Windows package third-party binaries (downloaded by Windows/vendor/fetch_vendor.sh)
+Windows/vendor/*.exe
+Windows/vendor/*.whl
+Windows/vendor/*.dll
+Windows/vendor/*.part
+
+# SDCC outputs
+examples/**/*.asm
+examples/**/*.lk
+examples/**/*.lst
+examples/**/*.map
+examples/**/*.rel
+examples/**/*.rst
+examples/**/*.sym
+examples/**/*.ihx
+examples/**/*.s19
+examples/**/*.hex
+examples/**/*.mem
+examples/**/*.cdb
+examples/**/*.adb
+Example Project/*.*
+!Example Project/main.c
+
+# local boards file (holds your own firmware paths)
+Flash Boards.json
+!Windows/pkg/Flash Boards.json

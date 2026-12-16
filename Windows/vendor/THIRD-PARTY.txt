@@ -1,0 +1,30 @@
+Third-party files in this package (all unmodified)
+===================================================
+
+NXPToolkit\libusb\libusb-1.0.dll
+    libusb 1.0 (https://libusb.info). License: GNU LGPL 2.1 or later.
+    Corresponding source: https://github.com/libusb/libusb
+    Taken unmodified from the PyPI wheel libusb_package-1.0.30.1-py3-none-win_amd64.whl
+    (Apache-2.0 wrapper by Chris Reed, https://github.com/pyocd/libusb-package).
+    SHA-256 698752cd7f4634c36a7e5dd18006ef27b839fd851db571b3991c750351d8bf55
+
+wheels\pyusb-1.3.1-py3-none-any.whl
+    pyusb 1.3.1 (https://github.com/pyusb/pyusb), BSD-3-Clause. From PyPI.
+    SHA-256 bf9b754557af4717fe80c2b07cc2b923a9151f5c08d17bdb5345dac09d6a0430
+
+drivers\zadig-2.9.exe
+    Zadig 2.9 (libwdi 1.5.1) by Pete Batard / Akeo Consulting. License: GNU GPL 3.0.
+    https://zadig.akeo.ie
+    Binary and corresponding source: https://github.com/pbatard/libwdi/releases/tag/v1.5.1
+    Authenticode-signed by Akeo Consulting.
+    SHA-256 4ecaa95df3da3621486a043aef8b3050b8bafe7c901402871e816229ef82039b
+    Used once per PC to bind Microsoft's WinUSB driver to the USBDM pod (VID 16D0 PID 0567).
+
+installers\python-3.13.1-amd64.exe
+    Python 3.13.1 for Windows x64 from python.org (PSF License Agreement).
+    https://www.python.org/downloads/release/python-3131/
+    SHA-256 6b33fa9a439a86f553f9f60e538ccabc857d2f308bc77c477c04a46552ade81f
+
+The rest of this package is NXP Toolkit (MIT License, https://github.com/BlinkingSun/nxp-toolkit).
+NXP and Freescale are trademarks of NXP B.V. This project is not affiliated with or
+endorsed by NXP Semiconductors.
